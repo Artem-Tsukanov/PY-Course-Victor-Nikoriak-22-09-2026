@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -4183,7 +4183,7 @@
 <li>прочитати <code>/docs</code> і <code>/openapi.json</code>, зібрати колекцію Postman з перевірками й запустити її з консолі;</li>
 <li>відрізнити ендпоінт, що блокує сервер, від того, що не блокує, — і довести це вимірами.</li>
 </ul>
-<p><strong>Ноутбук заняття:</strong> <a class="md-button md-button--primary" href="https://colab.research.google.com/github/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/blob/main/module_4/lessons/lesson_38_fastapi_basics/note_lesson_38_fastapi_student.ipynb">Відкрити вправи в Colab</a> <a class="solutions-link" href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/blob/main/module_4/lessons/lesson_38_fastapi_basics/note_lesson_38_fastapi.ipynb">Переглянути розв’язки</a> — API агрегатора через <code>TestClient</code>, без запуску сервера.</p>
+<p><strong>Проєкти заняття</strong> (ноутбука в цьому уроці немає, працюємо в проєктах): <a href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/tree/main/module_4/lessons/lesson_38_fastapi_basics/fastapi_start"><code>fastapi_start</code></a> — FastAPI з нуля за 12 кроків, від «Привіт, FastAPI» до CRUD нотаток; <a href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/tree/main/module_4/lessons/lesson_38_fastapi_basics/news_hub"><code>news_hub</code></a> — перший FastAPI-застосунок новинного агрегатора.</p>
 <p><strong>Довідник:</strong> <a href="../fastapi/fastapi_documentation/">FastAPI: архітектура, async і production-патерни</a>: розділи 1–5 — до цього уроку.</p>
 <div class="admonition tip">
 <p class="admonition-title">Презентація уроку</p>
@@ -4204,7 +4204,7 @@
 <tr>
 <td>FastAPI над <code>NewsItem</code></td>
 <td><a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/fastapi_app/">2 · FastAPI над NewsItem</a></td>
-<td><a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/what_is_fastapi/">Що таке FastAPI</a><br><a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/routes_and_validation/">Маршрути і валідація</a></td>
+<td><a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/what_is_fastapi/">Що таке FastAPI</a><br><a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/path_and_query/">Параметри шляху і запиту</a><br><a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/request_body/">Тіло запиту і валідація</a></td>
 <td>маршрути, path/query-параметри, тіло запиту, <code>response_model</code></td>
 </tr>
 <tr>
@@ -5116,13 +5116,13 @@
 </details>
 <h3 id="_12">Що далі<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Ноутбук заняття: <a class="md-button md-button--primary" href="https://colab.research.google.com/github/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/blob/main/module_4/lessons/lesson_38_fastapi_basics/note_lesson_38_fastapi_student.ipynb">Відкрити вправи в Colab</a> <a class="solutions-link" href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/blob/main/module_4/lessons/lesson_38_fastapi_basics/note_lesson_38_fastapi.ipynb">Переглянути розв’язки</a>.</li>
+<li>Проєкти заняття: <a href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/tree/main/module_4/lessons/lesson_38_fastapi_basics/fastapi_start"><code>fastapi_start</code></a> і <a href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/tree/main/module_4/lessons/lesson_38_fastapi_basics/news_hub"><code>news_hub</code></a>.</li>
 <li>Урок 39 — <code>NewsStore</code> → SQLAlchemy: новини переживають перезапуск сервера, унікальний <code>url</code> — обмеження бази, <code>GET /api/news</code> — SQL-запит з фільтрами. Довідник: розділи 6–8 (пул з'єднань, Repository, Unit of Work).</li>
 </ul>
 <h2 id="_13">Документація і джерела<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Код: <a href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/tree/main/module_4/lessons/lesson_38_fastapi_basics/news_hub"><code>news_hub</code></a> — API й скрапер з <code>news_dashboard/app/main.py</code> і <code>scraper.py</code> прототипу <code>news_dashboard</code>; <a href="https://github.com/NikoriakViktor/PY-Course-Victor-Nikoriak-22-09-2026/tree/main/module_4/lessons/lesson_38_fastapi_basics/fastapi_demo"><code>fastapi_demo</code></a> — там само.</li>
-<li><a href="https://nikoriakviktor.github.io/news_hub/">FastAPI-книга</a>, крок 2 Zero to Hero: <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/fastapi_app/">FastAPI над NewsItem</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/depends_and_lifespan/">Depends і lifespan</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/scrape_endpoint/">POST /api/scrape</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/openapi_and_postman/">OpenAPI і Postman</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/async_measurements/">async чи blocking</a>; частина III «Ядро FastAPI»: <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/routes_and_validation/">маршрути і валідація</a>, <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/dependencies/">залежності і lifespan</a>, <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/openapi/">OpenAPI</a>; частина IV «Async»: <a href="https://nikoriakviktor.github.io/news_hub/04_async/endpoint_types/">три типи ендпоінтів</a>, <a href="https://nikoriakviktor.github.io/news_hub/04_async/blocking_code/">блокуючий код</a></li>
+<li><a href="https://nikoriakviktor.github.io/news_hub/">FastAPI-книга</a>, крок 2 Zero to Hero: <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/fastapi_app/">FastAPI над NewsItem</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/depends_and_lifespan/">Depends і lifespan</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/scrape_endpoint/">POST /api/scrape</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/openapi_and_postman/">OpenAPI і Postman</a>, <a href="https://nikoriakviktor.github.io/news_hub/tutorials/02_fastapi_basics/async_measurements/">async чи blocking</a>; частина III «Ядро FastAPI»: <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/path_and_query/">Параметри шляху і запиту</a>, <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/request_body/">Тіло запиту і валідація</a>, <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/dependencies/">залежності і lifespan</a>, <a href="https://nikoriakviktor.github.io/news_hub/03_fastapi_core/openapi/">OpenAPI</a>; частина IV «Async»: <a href="https://nikoriakviktor.github.io/news_hub/04_async/endpoint_types/">три типи ендпоінтів</a>, <a href="https://nikoriakviktor.github.io/news_hub/04_async/blocking_code/">блокуючий код</a></li>
 <li>Довідник курсу: <a href="../fastapi/fastapi_documentation/">FastAPI: архітектура, async і production-патерни</a>.</li>
 <li>FastAPI: <a href="https://fastapi.tiangolo.com/tutorial/first-steps/">First Steps</a>, <a href="https://fastapi.tiangolo.com/tutorial/query-params-str-validations/">Query Parameters and String Validations</a>, <a href="https://fastapi.tiangolo.com/tutorial/body/">Request Body</a>, <a href="https://fastapi.tiangolo.com/tutorial/response-model/">Response Model</a>, <a href="https://fastapi.tiangolo.com/tutorial/handling-errors/">Handling Errors</a>, <a href="https://fastapi.tiangolo.com/tutorial/dependencies/">Dependencies</a>, <a href="https://fastapi.tiangolo.com/advanced/events/">Lifespan Events</a>, <a href="https://fastapi.tiangolo.com/tutorial/testing/">Testing</a>, <a href="https://fastapi.tiangolo.com/advanced/testing-dependencies/">Testing Dependencies with Overrides</a>, <a href="https://fastapi.tiangolo.com/async/">Concurrency and async / await</a></li>
 <li><a href="https://spec.openapis.org/oas/latest.html">OpenAPI Specification</a></li>
